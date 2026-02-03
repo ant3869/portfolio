@@ -13,15 +13,19 @@ export default function About() {
           {/* Main About Text */}
           <div className="lg:col-span-2 space-y-6">
             <p className="text-lg">
-              Hello! I'm a passionate software developer specializing in creating tools and automations that enhance developer productivity. With over 5 years of experience building software across various domains, I focus on crafting elegant solutions that simplify complex problems.
+              I'm Anthony—an IT guy, builder, and problem-solver. I design scripts, apps, and tools to make workflows faster, cleaner, and less frustrating.
             </p>
             
             <p>
-              My journey in tech began with a fascination for how things work under the hood. This curiosity led me to explore low-level systems programming, where I developed a strong foundation in C++ and C#. Eventually, I discovered my true passion: creating tools that make developers' lives easier and workflows more efficient.
+              I'm self-taught—no formal background, just trial, error, and a lot of Googling. I don't have all the answers, but I know how to dig until I find them. Over the years, I've learned to wrangle C++, C#, Python, PowerShell, and modern web stacks like React and Flask.
             </p>
             
             <p>
-              Today, I channel my expertise into building automation systems, developer utilities, and workflow optimizations that save teams countless hours and enable them to focus on what truly matters—building great products.
+              I work in IT for a major retail company, where I build internal tools, automation systems, and utilities that help teams skip the repetitive junk and get to the real work. It's not always clean or elegant, but it works—and when it breaks, I fix it.
+            </p>
+            
+            <p>
+              Today, I rely heavily on AI tools to assist with development. I'm not claiming mastery—I'm practical. I use what works, learn as I go, and build things that solve real problems.
             </p>
             
             <div className="flex items-center gap-2 pt-2 text-primary">
@@ -40,24 +44,11 @@ export default function About() {
               <CardContent className="p-4">
                 <div className="space-y-1">
                   <div className="flex justify-between items-start">
-                    <h4 className="font-semibold">MSc Computer Science</h4>
-                    <span className="text-sm text-muted-foreground">2018-2020</span>
+                    <h4 className="font-semibold">Associates of Science</h4>
+                    <span className="text-sm text-muted-foreground">2013-2015</span>
                   </div>
-                  <p className="text-sm text-muted-foreground">Stanford University</p>
-                  <p className="text-sm">Specialized in Software Engineering and Systems</p>
-                </div>
-              </CardContent>
-            </Card>
-            
-            <Card className="card-hover">
-              <CardContent className="p-4">
-                <div className="space-y-1">
-                  <div className="flex justify-between items-start">
-                    <h4 className="font-semibold">BSc Computer Science</h4>
-                    <span className="text-sm text-muted-foreground">2014-2018</span>
-                  </div>
-                  <p className="text-sm text-muted-foreground">MIT</p>
-                  <p className="text-sm">Focus on Algorithm Design and Data Structures</p>
+                  <p className="text-sm text-muted-foreground">Mississippi Gulf Community College</p>
+                  <p className="text-sm">Entry level c++ and general academics with advanced mathmatics</p>
                 </div>
               </CardContent>
             </Card>
@@ -66,20 +57,9 @@ export default function About() {
               <CardContent className="p-4">
                 <div className="space-y-1">
                   <h4 className="font-semibold">Certifications</h4>
-                  <ul className="text-sm space-y-1">
-                    <li className="flex items-start">
-                      <Dot className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
-                      <span>Microsoft Certified: Azure Developer Associate</span>
-                    </li>
-                    <li className="flex items-start">
-                      <Dot className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
-                      <span>AWS Certified DevOps Engineer</span>
-                    </li>
-                    <li className="flex items-start">
-                      <Dot className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
-                      <span>Google Professional Cloud Developer</span>
-                    </li>
-                  </ul>
+                  <p className="text-sm text-muted-foreground">
+                    Currently working toward industry certifications while building real-world experience.
+                  </p>
                 </div>
               </CardContent>
             </Card>
